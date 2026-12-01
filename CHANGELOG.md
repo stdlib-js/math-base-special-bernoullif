@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-30)
+## Unreleased (2026-12-01)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`ebbcbbd`](https://github.com/stdlib-js/stdlib/commit/ebbcbbd476c0357de490fc720e137db7b3ec9965) - **refactor:** use `constants/float32/nan` in `math/base/special/bernoullif` [(#17040)](https://github.com/stdlib-js/stdlib/pull/17040) _(by Chirag Anand)_
 -   [`70d5a6e`](https://github.com/stdlib-js/stdlib/commit/70d5a6e8cc4c89bd2a0f85b6556c501059457afc) - **docs:** fix return annotations [(#16992)](https://github.com/stdlib-js/stdlib/pull/16992) _(by Philipp Burckhardt)_
 -   [`c568729`](https://github.com/stdlib-js/stdlib/commit/c568729af2a4908e564647f15cadccc8ad62f59b) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`e67a5aa`](https://github.com/stdlib-js/stdlib/commit/e67a5aad659d8f6623e4ab8ac94687a8586ea83a) - **docs:** update Markdown equation elements _(by stdlib-bot)_
@@ -29,8 +30,9 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Chirag Anand
 -   Karan Anand
 -   Philipp Burckhardt
 
